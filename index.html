@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamtali Travel | Tu Agencia de Viajes Global</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/svg+xml" href="./assets/kamtali-bco.png" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="platform.css">
+</head>
+<body class="bg-[#f4f7f6] font-['Poppins',sans-serif] text-slate-800">
+<!--  -->
+    <header class="sticky top-0 z-50 bg-[#0b2545] shadow-lg text-white">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+<!--                 <img src="" alt="Kamtali Travel Logo" class="h-12 w-12 rounded-full object-cover border-2 border-[#8da9c4]" onerror="this.src='https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=100'">
+ -->                <span class="font-bold text-xl tracking-wider text-white">KAMTALI <span class="text-[#8da9c4]">TRAVEL</span></span>
+            </div>
+            <!-- nav -->
+            <nav class="hidden md:flex items-center space-x-7 font-medium">
+                <a href="index.html" class="hover:text-[#8da9c4] transition">Inicio</a>
+                <a href="about.html" class="hover:text-[#8da9c4] transition">Nosotros</a>
+                <a href="viajes.html" class="hover:text-[#8da9c4] transition">Viajes</a>
+                <a href="experiencias.html" class="hover:text-[#8da9c4] transition">Experiencias</a>
+                <a href="contacto.html" class="hover:text-[#8da9c4] transition">Contacto</a>
+                <a href="shop.html" class="hover:text-[#8da9c4] transition">Travel Shop</a>
+            </nav>
+            <a href="cart.html" class="text-sm hover:text-[#8da9c4]">Carrito <span data-cart-count>0</span></a>
+            <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20quiero%20informacion" target="_blank" class="bg-[#134074] hover:bg-[#8da9c4] hover:text-[#0b2545] text-white px-5 py-2 rounded-full font-semibold transition shadow-md">
+                Escríbenos
+            </a>
+        </div>
+    </header>
+<!-- inicio -->
+
+    <section id="inicio" class="relative bg-[#0b2545] text-white py-24 px-4 min-h-[85vh] flex items-center" style="background-image: linear-gradient(rgba(11, 37, 69, 0.85), rgba(11, 37, 69, 0.95)), url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1920'); background-size: cover; background-position: center;">
+        <div class="container mx-auto text-center max-w-4xl relative z-10">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 tracking-tight animate-fade-in">
+                Explora el mundo entero con <span class="text-[#8da9c4]">Kamtali Travel</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
+                Diseñamos experiencias inolvidables. Viajes grupales, cruceros de ensueño y destinos internacionales hechos a tu medida.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#grupales" class="bg-[#8da9c4] hover:bg-white text-[#0b2545] font-bold px-8 py-4 rounded-lg shadow-xl transition transform hover:-translate-y-1">
+                    Ver Próximos Grupos
+                </a>
+                <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20me%20gustaria%20cotizar" target="_blank" class="border-2 border-white hover:bg-white hover:text-[#0b2545] text-white font-bold px-8 py-4 rounded-lg transition transform hover:-translate-y-1">
+                    Cotizar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+<!-- por que viajar con nosotros -->
+        <section class="py-16 container mx-auto px-4 max-w-6xl">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-slate-900">¿Por qué viajar con nosotros?</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center">
+               <!--  <div class="text-3xl mb-3">🛡️</div> -->
+                <h3 class="font-bold text-lg mb-2">Asesoría 24/7</h3>
+                <p class="text-slate-600 text-sm">Te acompañamos antes, durante y después de tu viaje para tu total tranquilidad.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center">
+                <!-- <div class="text-3xl mb-3">✨</div> -->
+                <h3 class="font-bold text-lg mb-2">Planes a Medida</h3>
+                <p class="text-slate-600 text-sm">Adaptamos los itinerarios de acuerdo a tus gustos, tiempos y presupuesto.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center">
+                <!-- <div class="text-3xl mb-3">💎</div> -->
+                <h3 class="font-bold text-lg mb-2">Experiencias Únicas</h3>
+                <p class="text-slate-600 text-sm">Acceso a guías locales certificados y parajes fuera de las rutas comunes.</p>
+            </div>
+        </div>
+    </section>
+<!-- proximos viajes grupales -->
+    <section id="grupales" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-sm font-bold tracking-widest text-[#134074] uppercase bg-slate-100 px-3 py-1 rounded-full">¡Cupos Limitados!</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-3 text-[#0b2545]">Próximos Viajes Grupales Destacados</h2>
+                <p class="text-slate-600 mt-2">Únete a nuestras comunidades de viajeros y vive aventuras únicas con itinerarios organizados.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                 <div class="bg-[#f4f7f6] rounded-2xl overflow-hidden shadow-xl border border-slate-100 flex flex-col justify-between">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?q=80&w=800" alt="Las Vegas" class="w-full h-64 object-cover">
+                        <span class="absolute top-4 left-4 bg-orange-500 text-white font-bold text-xs uppercase px-3 py-1 rounded-full tracking-wider">Grupo de Verano</span>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-2xl font-bold text-[#0b2545] mb-2">Grupo Exclusivo: Las Vegas & Disney</h3>
+                        <p class="text-sm font-semibold text-[#134074] mb-4">Del 27 al 31 de Julio</p>
+                        <p class="text-slate-600 mb-6 text-justify">Una combinación perfecta de magia y diversión extrema. Disfruta el deslumbrante ambiente y shows únicos de Las Vegas, seguido de la adrenalina y la magia inolvidable en los parques de Disney. ¡Perfecto para viajar acompañado y seguro!</p>
+                        
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 mb-6">
+                            <p class="text-center text-xs font-bold text-slate-500 uppercase tracking-wide mb-2">¡Viaje realizado!</p>
+                            <!-- <div class="grid grid-cols-4 gap-2 text-center">
+                                <div class="bg-[#0b2545] text-white p-2 rounded"><span id="lv-days" class="block text-xl font-bold">00</span><span class="text-[10px] uppercase text-slate-300">Días</span></div>
+                                <div class="bg-[#0b2545] text-white p-2 rounded"><span id="lv-hours" class="block text-xl font-bold">00</span><span class="text-[10px] uppercase text-slate-300">Hrs</span></div>
+                                <div class="bg-[#0b2545] text-white p-2 rounded"><span id="lv-mins" class="block text-xl font-bold">00</span><span class="text-[10px] uppercase text-slate-300">Min</span></div>
+                                <div class="bg-[#0b2545] text-white p-2 rounded"><span id="lv-secs" class="block text-xl font-bold">00</span><span class="text-[10px] uppercase text-slate-300">Seg</span></div>
+                            </div> -->
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                       <!--  <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20quiero%20apartar%20mi%20lugar%20para%20el%20viaje%20grupal%20a%20Las%20Vegas%20y%20Disney" target="_blank" class="block w-full bg-[#134074] hover:bg-[#0b2545] text-white text-center font-bold py-3 px-4 rounded-xl transition shadow-lg">
+                            
+                        </a> -->
+                    </div>
+                </div> 
+
+                <div class="bg-[#f4f7f6] rounded-2xl overflow-hidden shadow-xl border border-slate-100 flex flex-col justify-between">
+                <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=800" alt="París" class="w-full h-64 object-cover">
+                        <span class="absolute top-4 left-4 bg-indigo-600 text-white font-bold text-xs uppercase px-3 py-1 rounded-full tracking-wider">Navidad & Año Nuevo</span>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-2xl font-bold text-[#0b2545] mb-2">Gran Grupo Europeo: Luces de Invierno</h3>
+                        <p class="text-sm font-semibold text-[#134074] mb-4">Del 21 de Diciembre al 1 de Enero del 2027</p>
+                        <p class="text-slate-600 mb-6 text-justify">El viaje de tus sueños por el viejo continente. Descubre Madrid, <strong>Navidad en Roma</strong>, Florencia, Pisa, Londres, París y las calles de Brujas. Vive una hermosa e inolvidable noche de  y celebra un espectacular <strong>Fin de Año en París</strong> bajo las luces de la Torre Eiffel.</p>
+                        
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 mb-6">
+                            <div data-countdown="2026-12-21T00:00:00" data-confirmed="true"></div>
+                        <!--     <div class="grid grid-cols-4 gap-2 text-center">
+                                <div class="bg-[#0b2545] text-white p-2 rounded"><span id="eu-days" class="block text-xl font-bold">00</span><span class="text-[10px] uppercase text-slate-300">Días</span></div>
+                                <div class="bg-[#0b2545] text-white p-2 rounded"><span id="eu-hours" class="block text-xl font-bold">00</span><span class="text-[10px] uppercase text-slate-300">Hrs</span></div>
+                                <div class="bg-[#0b2545] text-white p-2 rounded"><span id="eu-mins" class="block text-xl font-bold">00</span><span class="text-[10px] uppercase text-slate-300">Min</span></div>
+                                <div class="bg-[#0b2545] text-white p-2 rounded"><span id="eu-secs" class="block text-xl font-bold">00</span><span class="text-[10px] uppercase text-slate-300">Seg</span></div>
+                            </div> -->
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20solicito%20itinerario%20y%20precios%20para%20el%20grupo%20de%20Europa" target="_blank" class="block w-full bg-[#134074] hover:bg-[#0b2545] text-white text-center font-bold py-3 px-4 rounded-xl transition shadow-lg">
+                            Solicitar Itinerario por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+<!-- servicios de viajes -->
+ <!--    <section id="categorias" class="py-20 bg-[#f4f7f6]">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#0b2545]">Nuestros Servicios de Viaje</h2>
+                <p class="text-slate-600 mt-2">Además de nuestras salidas grupales organizadas, diseñamos tus vacaciones soñadas de forma individual.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md border border-slate-100 hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 bg-[#8da9c4]/20 rounded-lg flex items-center justify-center text-[#134074] font-bold text-xl mb-6">🇲🇽</div>
+                        <h4 class="text-xl font-semibold text-[#0b2545] mb-3">Viajes Nacionales</h4>
+                        <p class="text-slate-600 text-sm text-justify mb-6">Descubre tesoros arqueológicos, las playas más hermosas de la costa, pueblos mágicos coloniales y recorridos culinarios únicos en el país. Gestionamos tus vuelos locales, transportación terrestre y los mejores hoteles.</p>
+                    </div>
+                    <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20quiero%20cotizar%20un%20viaje%20nacional" target="_blank" class="text-[#134074] font-bold text-sm hover:text-[#0b2545]">
+                        Cotizar Destino Nacional &rarr;
+                    </a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-md border border-slate-100 hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 bg-[#8da9c4]/20 rounded-lg flex items-center justify-center text-[#134074] font-bold text-xl mb-6">🌎</div>
+                        <h4 class="text-xl font-semibold text-[#0b2545] mb-3">Viajes Internacionales</h4>
+                        <p class="text-slate-600 text-sm text-justify mb-6">Cruza fronteras con total tranquilidad. Te llevamos a los destinos más emblemáticos de América, Asia, África o el Medio Oriente, encargándonos de todo tu hospedaje, seguros de viajero y tours guiados en tu idioma.</p>
+                    </div>
+                    <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20me%20interesa%20un%20viaje%20internacional" target="_blank" class="text-[#134074] font-bold text-sm hover:text-[#0b2545]">
+                        Explorar Destinos Mundiales &rarr;
+                    </a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-md border border-slate-100 hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 bg-[#8da9c4]/20 rounded-lg flex items-center justify-center text-[#134074] font-bold text-xl mb-6">🚢</div>
+                        <h4 class="text-xl font-semibold text-[#0b2545] mb-3">Cruceros de Ensueño</h4>
+                        <p class="text-slate-600 text-sm text-justify mb-6">Navega por las espectaculares aguas del Caribe, el Mediterráneo o los imponentes glaciares de Alaska. Trabajamos de la mano con las cadenas navieras más prestigiosas del mundo para brindarte camarotes premium.</p>
+                    </div>
+                    <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20quiero%20informacion%20de%20cruceros" target="_blank" class="text-[#134074] font-bold text-sm hover:text-[#0b2545]">
+                        Ver Rutas de Cruceros &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+  <!-- carrousel -->
+    <!-- SECCIÓN 10 DESTINOS SOÑADOS (CARRUSEL INTERACTIVO) -->
+    <section id="" class="py-20 bg-slate-100 overflow-hidden border-y border-slate-200">
+        <div class="container mx-auto px-4 max-w-6xl">
+            
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-widest text-sky-600 uppercase bg-sky-100 px-3 py-1 rounded-full">Destino Estrella</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold mt-3 text-slate-900">Nuestro Viaje Principal</h2>
+                <p class="text-slate-500 mt-2">La experiencia insignia que hemos diseñado exclusivamente para ti esta temporada.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden mb-20 border border-slate-200/60 grid md:grid-cols-2 gap-0">
+                <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?q=80&w=1000" alt="Nueva York" class="w-full h-80 md:h-full object-cover">
+                <div class="p-8 md:p-12 flex flex-col justify-center">
+                    <span class="text-xs font-bold text-amber-600 uppercase tracking-wider mb-2">★ El más solicitado ★</span>
+                    <h3 class="text-3xl font-bold text-slate-900 mb-4">Nueva York: La Ciudad que Nunca Duerme</h3>
+                    <p class="text-slate-600 text-justify mb-8 leading-relaxed text-sm">Camina entre los deslumbrantes espectáculos de Broadway, cruza el emblemático Puente de Brooklyn y tómate un respiro en el corazón verde de Central Park. Un viaje mágico diseñado para cautivarte en cada esquina.</p>
+                    <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20me%20interesa%20el%20viaje%20principal%20a%20Nueva%20York" target="_blank" class="inline-block bg-sky-600 hover:bg-sky-700 text-white text-center font-bold py-4 px-6 rounded-xl transition shadow-lg transform hover:-translate-y-0.5">
+                        Cotizar Nueva York por WhatsApp
+                    </a>
+                </div>
+            </div>
+
+              <section id="categorias" class="py-20 bg-[#f4f7f6]">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#0b2545]">Nuestros Servicios de Viaje</h2>
+                <p class="text-slate-600 mt-2">Además de nuestras salidas grupales organizadas, diseñamos tus vacaciones soñadas de forma individual.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md border border-slate-100 hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+<!--                         <div class="h-12 w-12 bg-[#8da9c4]/20 rounded-lg flex items-center justify-center text-[#134074] font-bold text-xl mb-6">🇲🇽</div>
+ -->                        <h4 class="text-xl font-semibold text-[#0b2545] mb-3">Viajes Nacionales</h4>
+                        <p class="text-slate-600 text-sm text-justify mb-6">Descubre tesoros arqueológicos, las playas más hermosas de la costa, pueblos mágicos coloniales y recorridos culinarios únicos en el país. Gestionamos tus vuelos locales, transportación terrestre y los mejores hoteles.</p>
+                    </div>
+                    <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20quiero%20cotizar%20un%20viaje%20nacional" target="_blank" class="text-[#134074] font-bold text-sm hover:text-[#0b2545]">
+                        Cotizar Destino Nacional &rarr;
+                    </a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-md border border-slate-100 hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+<!--                         <div class="h-12 w-12 bg-[#8da9c4]/20 rounded-lg flex items-center justify-center text-[#134074] font-bold text-xl mb-6">🌎</div>
+ -->                        <h4 class="text-xl font-semibold text-[#0b2545] mb-3">Viajes Internacionales</h4>
+                        <p class="text-slate-600 text-sm text-justify mb-6">Cruza fronteras con total tranquilidad. Te llevamos a los destinos más emblemáticos de América, Asia, África o el Medio Oriente, encargándonos de todo tu hospedaje, seguros de viajero y tours guiados en tu idioma.</p>
+                    </div>
+                    <a href="https://wa.me/+525615999821?text=Hola%20Kamtali%20Travel,%20me%20interesa%20un%20viaje%20internacional" target="_blank" class="text-[#134074] font-bold text-sm hover:text-[#0b2545]">
+                        Explorar Destinos Mundiales &rarr;
+                    </a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-md border border-slate-100 hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+<!--                         <div class="h-12 w-12 bg-[#8da9c4]/20 rounded-lg flex items-center justify-center text-[#134074] font-bold text-xl mb-6">🚢</div>
+ -->                        <h4 class="text-xl font-semibold text-[#0b2545] mb-3">Cruceros de Ensueño</h4>
+                        <p class="text-slate-600 text-sm text-justify mb-6">Navega por las espectaculares aguas del Caribe, el Mediterráneo o los imponentes glaciares de Alaska. Trabajamos de la mano con las cadenas navieras más prestigiosas del mundo para brindarte camarotes premium.</p>
+                    </div>
+                    <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20quiero%20informacion%20de%20cruceros" target="_blank" class="text-[#134074] font-bold text-sm hover:text-[#0b2545]">
+                        Ver Rutas de Cruceros &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+            <div id="destinos" class="text-center max-w-2xl mx-auto mb-10">
+                <h3 class="text-3xl font-extrabold text-slate-900">Explora Más Destinos Increíbles</h3>
+                <p class="text-slate-500 mt-2 text-sm">Usa las flechas laterales o arrastra las tarjetas con el mouse para navegar.</p>
+            </div>
+
+            <div class="relative px-2">
+                <div id="carousel-track" class="custom-carousel-track">
+                    
+<!--                     <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?q=80&w=500" alt="China" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Mística China</h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">Recorre la Gran Muralla, descubre la Ciudad Prohibida en Pekín y sorpréndete con los rascacielos futuristas de Shanghái.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20viajar%20a%20China" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div> -->
+
+  <!--                   <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=500" alt="Japón" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Japón Fascinante</h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">Maravíllate con los templos históricos de Kioto, los neones vibrantes de Tokio y las espectaculares vistas del Monte Fuji.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20viajar%20a%20Japon" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div> -->
+
+                    <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?q=80&w=500" alt="Cancún" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Paraíso Cancún</h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">Relájate en playas de arena blanca y aguas turquesa. Disfruta de exclusivos resorts todo incluido y explora Chichén Itzá.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20viajar%20a%20Cancun" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div>
+
+                    <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.pexels.com/photos/33679004/pexels-photo-33679004.jpeg" alt="Cancún" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Puerto Vallarta te espera! </h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">Imagínate caminando por la playa, disfrutando de un atardecer frente al mar y olvidándote por unos días de la rutina. 🌴✨ A veces, lo único que necesitamos es hacer las maletas y regalarnos una nueva aventura.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20viajar%20a%20Cancun" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div>
+
+                    <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1548574505-5e239809ee19?q=80&w=500" alt="Crucero" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Crucero Mágico Disney</h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">La magia de Disney en alta mar. Entretenimiento de clase mundial, encuentros con tus personajes favoritos e islas privadas.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20el%20Crucero%20Disney" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div>
+
+                    <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1536308037887-165852797016?q=80&w=500" alt="Colombia" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Ritmo de Colombia</h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">Enamórate del encanto amurallado de Cartagena de Indias, la calidez de Medellín y los impresionantes paisajes del Eje Cafetero.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20viajar%20a%20Colombia" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div>
+
+                    <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?q=80&w=500" alt="Perú" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Perú Ancestral</h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">Descubre los misterios incas en Machu Picchu, camina por la histórica ciudad de Cusco y deléitate con su gastronomía.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20viajar%20a%20Peru" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div>
+
+                <!--     <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=500" alt="África" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Aventura en África</h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">Vive un safari inolvidable en Kenia o Sudáfrica, observa la fauna salvaje de cerca y maravíllate con puestas de sol únicas.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20un%20Safari%20en%20Africa" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div> -->
+
+<!--                     <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?q=80&w=500" alt="Turquía" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Turquía Fascinante</h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">Vuela en globo aerostático sobre Capadocia, recorre los bazares de Estambul y relájate en las aguas de Pamukkale.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20viajar%20a%20Turquia" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div> -->
+
+                 <!--    <div class="custom-destination-card min-w-[290px] md:min-w-[340px] max-w-[340px] bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1524820197278-540916411e20?q=80&w=500" alt="Australia" class="h-48 w-full object-cover pointer-events-none">
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h4 class="font-bold text-lg text-slate-900 mb-2">Australia Salvaje</h4>
+                                <p class="text-slate-600 text-xs text-justify leading-relaxed">Visita la Ópera de Sídney, bucea en la Gran Barrera de Coral y vive la experiencia única de conocer su fauna silvestre.</p>
+                            </div>
+                            <a href="https://wa.me/525615999821?text=Me%20interesa%20viajar%20a%20Australia" target="_blank" class="block w-full text-center bg-sky-600 text-white font-semibold py-2.5 rounded-xl text-xs hover:bg-sky-700 transition">Me interesa</a>
+                        </div>
+                    </div> -->
+
+                </div>
+
+                <button id="carousel-btn-prev" class="absolute left-[-20px] top-1/2 -translate-y-1/2 bg-slate-900 text-white w-12 h-12 rounded-full shadow-xl flex items-center justify-center hover:bg-sky-600 active:scale-95 transition-all z-10 cursor-pointer">&larr;</button>
+                <button id="carousel-btn-next" class="absolute right-[-20px] top-1/2 -translate-y-1/2 bg-slate-900 text-white w-12 h-12 rounded-full shadow-xl flex items-center justify-center hover:bg-sky-600 active:scale-95 transition-all z-10 cursor-pointer">&rarr;</button>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#0b2545]">Opiniones de Nuestros Viajeros</h2>
+                <p class="text-slate-600 mt-2">La mayor satisfacción de Kamtali Travel es acompañar los sueños de nuestros clientes.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-[#f4f7f6] p-6 rounded-2xl border border-slate-100">
+                    <p class="text-slate-600 italic text-sm mb-6">"Viajar al grupo de Europa con Kamtali fue la mejor decisión de mi vida. Pasar Navidad en Venecia fue mágico y la coordinación en cada ciudad fue impecable."</p>
+                    <div class="flex items-center space-x-3">
+                        <div class="bg-[#134074] text-white h-10 w-10 rounded-full flex items-center justify-center font-bold text-xs">CP</div>
+                        <div>
+                            <h5 class="font-bold text-sm text-[#0b2545]">Carlos Pérez</h5>
+                            <p class="text-xs text-slate-500">Viajero Grupo Europa</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#f4f7f6] p-6 rounded-2xl border border-slate-100">
+                    <p class="text-slate-600 italic text-sm mb-6">"Llevé a mis hijos al viaje de Las Vegas y Disney. Excelente seguridad, hoteles muy bien ubicados y los coordinadores súper atentos a cada detalle familiar."</p>
+                    <div class="flex items-center space-x-3">
+                        <div class="bg-[#134074] text-white h-10 w-10 rounded-full flex items-center justify-center font-bold text-xs">MG</div>
+                        <div>
+                            <h5 class="font-bold text-sm text-[#0b2545]">Mariana Gómez</h5>
+                            <p class="text-xs text-slate-500">Viaje Familiar Grupal</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#f4f7f6] p-6 rounded-2xl border border-slate-100">
+                    <p class="text-slate-600 italic text-sm mb-6">"Reservamos un crucero por el Caribe mediante Kamtali Travel. Consiguieron una tarifa excelente todo incluido y un camarote hermoso con balcón."</p>
+                    <div class="flex items-center space-x-3">
+                        <div class="bg-[#134074] text-white h-10 w-10 rounded-full flex items-center justify-center font-bold text-xs">LR</div>
+                        <div>
+                            <h5 class="font-bold text-sm text-[#0b2545]">Laura Rodríguez</h5>
+                            <p class="text-xs text-slate-500">Cliente de Crucero</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="bg-[#0b2545] text-white py-12 border-t-4 border-[#134074]">
+        <div class="container mx-auto px-4 text-center">
+            <p class="font-semibold text-lg">Kamtali Travel &copy; 2026</p>
+            <div class="flex flex-wrap justify-center gap-6 text-sm mt-5">
+                <a href="index.html" class="hover:text-[#8da9c4]">Inicio</a>
+                <a href="about.html" class="hover:text-[#8da9c4]">Nosotros</a>
+                <a href="viajes.html" class="hover:text-[#8da9c4]">Viajes</a>
+                <a href="contacto.html" class="hover:text-[#8da9c4]">Contacto</a>
+                <a href="shop.html" class="hover:text-[#8da9c4]">Travel Shop</a>
+            </div>
+            <p class="text-xs text-slate-400 mt-4">Creando memorias por todo el planeta. Todos los derechos reservados.</p>
+        </div>
+    <div class="text-center text-xs opacity-70 mt-4"><a href="admin.html">Acceso administrativo</a></div></footer>
+               
+
+    <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20estoy%20viendo%20la%20pagina%20y%20quiero%20asesoria" target="_blank" class="whatsapp-float shadow-2xl" aria-label="Contacto por WhatsApp">
+        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.413 9.863-9.847.001-2.633-1.02-5.107-2.875-6.964S14.638 1.461 12.007 1.46c-5.435 0-9.861 4.414-9.864 9.848-.001 1.73.457 3.414 1.326 4.933l-.43 1.571 1.61-.422zM17.51 14.86c-.304-.152-1.794-.885-2.047-.978-.254-.092-.44-.139-.625.139-.185.278-.71.885-.87 1.07-.16.185-.32.208-.624.056-.304-.152-1.284-.473-2.447-1.51-1.007-.896-1.517-2.003-1.714-2.338-.197-.334-.021-.515.15-.686.154-.153.304-.352.456-.528.152-.176.203-.296.304-.494.102-.198.051-.37-.025-.523-.076-.152-.625-1.506-.856-2.062-.225-.54-.452-.467-.624-.476l-.532-.01c-.185 0-.486.07-.741.349-.254.278-.972.951-.972 2.319s1.02 2.688 1.162 2.874c.143.185 2.007 3.066 4.863 4.298.68.293 1.21.468 1.623.6a3.9 3.9 0 0 0 1.782.112c.54-.08 1.794-.733 2.047-1.441.254-.707.254-1.314.178-1.441-.076-.127-.278-.203-.582-.355z"/>
+        </svg>
+    </a>
+
+    <script src="app.js"></script>
+<script src="countdown.js"></script>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="site-commerce.js"></script>
+</body>
+</html>

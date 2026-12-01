@@ -1,0 +1,69 @@
+/* Riel deslizable del carrusel */
+.custom-carousel-track {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 20px;
+    padding-top: 5px;
+    user-select: none; 
+}
+
+/* Ocultar barra de desplazamiento en Chrome, Safari y Opera */
+.custom-carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+/* Ocultar barra de desplazamiento en IE, Edge y Firefox */
+.custom-carousel-track {
+    -ms-overflow-style: none;  
+    scrollbar-width: none;  
+}
+
+/* Punto de anclaje de tarjetas */
+.custom-destination-card {
+    scroll-snap-align: start;
+}
+/* Botón Flotante de WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1) rotate(10deg);
+    background-color: #20ba5a;
+}
+
+/* Animaciones de Entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out forwards;
+}
+/* Kamtali Travel Shop */
+.product-card { background:#f4f7f6; border:1px solid #e2e8f0; border-radius:1.25rem; overflow:hidden; box-shadow:0 8px 24px rgba(11,37,69,.06); display:flex; flex-direction:column; transition:transform .25s ease,box-shadow .25s ease; }
+.product-card:hover { transform:translateY(-5px); box-shadow:0 16px 32px rgba(11,37,69,.12); }
+.product-image { width:100%; height:230px; object-fit:cover; }
+.product-kicker { color:#54718e; font-size:.68rem; text-transform:uppercase; letter-spacing:.16em; font-weight:700; margin-bottom:.5rem; }
+.product-title { color:#0b2545; font-size:1.2rem; font-weight:700; margin-bottom:.55rem; }
+.product-desc { color:#64748b; font-size:.86rem; line-height:1.65; min-height:4.3rem; }
+.product-bottom { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.8rem; margin-top:1.25rem; }
+.product-price { color:#0b2545; font-size:1.1rem; font-weight:700; }
+.product-link { color:#134074; font-size:.8rem; font-weight:700; text-decoration:underline; text-underline-offset:4px; }

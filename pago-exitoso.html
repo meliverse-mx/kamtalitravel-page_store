@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Estamos verificando tu pago | Kamtali Travel</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="platform.css"></head>
+<body>
+<header class="kt-header"><a class="kt-brand" href="index.html">KAMTALI <span>TRAVEL</span></a><nav><a href="index.html">Inicio</a><a href="viajes.html">Viajes</a><a href="experiencias.html">Experiencias</a><a href="shop.html">Travel Shop</a></nav></header>
+<main class="kt-wrap" style="max-width:760px;text-align:center;min-height:60vh;display:flex;flex-direction:column;justify-content:center;align-items:center">
+  <p class="eyebrow">KAMTALI TRAVEL SHOP</p>
+  <h1 style="font-size:clamp(2rem,5vw,3rem);color:#0b2545;font-weight:800">¡Gracias por tu compra!</h1>
+  <p style="max-width:580px;line-height:1.8;color:#526274">Regresaste desde Mercado Pago. Estamos verificando el estado de tu pago en nuestro sistema. La confirmación definitiva se realizará cuando recibamos y validemos la notificación segura de Mercado Pago.</p>
+  <p id="orderReference" class="kt-muted" style="margin:18px 0"></p>
+  <a class="kt-button" href="shop.html">Volver a Travel Shop</a>
+</main>
+<footer class="kt-footer">Kamtali Travel · Tus agentes, tus aliados, tus aventuras.</footer>
+<script>const order=new URLSearchParams(location.search).get('order');if(order)document.getElementById('orderReference').textContent='Referencia de pedido: '+order;</script>
+</body></html>

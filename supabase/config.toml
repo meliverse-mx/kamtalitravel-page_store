@@ -1,0 +1,4 @@
+[functions.create-checkout]
+# Checkout de invitado: el frontend no tiene sesión Supabase.
+# Antes de exponerlo públicamente, añade rate limiting/CAPTCHA y validación estricta en servidor.
+verify_jwt = false

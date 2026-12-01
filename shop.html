@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b2545">
+  <title>Kamtali Travel Shop | Accesorios para viajar</title>
+  <meta name="description" content="Descubre accesorios de viaje, organizadores, recuerdos y kits pensados para acompañarte en tus aventuras.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="./assets/kamtali-bco.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="platform.css">
+</head>
+<body class="bg-[#f4f7f6] font-['Poppins',sans-serif] text-slate-800">
+  <header class="sticky top-0 z-50 bg-[#0b2545] shadow-lg text-white">
+    <div class="container mx-auto px-4 py-3 flex flex-wrap justify-between items-center gap-3">
+      <a href="index.html" class="font-bold text-xl tracking-wider text-white">KAMTALI <span class="text-[#8da9c4]">TRAVEL</span></a>
+      <nav class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm md:text-base font-medium">
+        <a href="index.html" class="hover:text-[#8da9c4] transition">Inicio</a>
+        <a href="about.html" class="hover:text-[#8da9c4] transition">Nosotros</a>
+        <a href="viajes.html" class="hover:text-[#8da9c4] transition">Viajes</a>
+                <a href="experiencias.html" class="hover:text-[#8da9c4] transition">Experiencias</a>
+        <a href="contacto.html" class="hover:text-[#8da9c4] transition">Contacto</a>
+        <a href="shop.html" class="hover:text-[#8da9c4] transition">Travel Shop</a>
+      </nav>
+      <a href="cart.html" class="text-sm hover:text-[#8da9c4]">Carrito <span data-cart-count>0</span></a>
+      <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20quiero%20informacion" target="_blank" rel="noopener" class="bg-[#134074] hover:bg-[#8da9c4] hover:text-[#0b2545] text-white px-4 py-2 rounded-full text-sm font-semibold transition shadow-md">Escríbenos</a>
+    </div>
+  </header>
+  <main>
+    <section class="relative text-white py-20 md:py-28 px-4" style="background-image:linear-gradient(rgba(11,37,69,.86),rgba(11,37,69,.9)),url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1800');background-size:cover;background-position:center">
+      <div class="container mx-auto max-w-4xl text-center">
+        <p class="uppercase tracking-[.25em] text-xs font-semibold text-[#8da9c4] mb-4">Kamtali Travel Shop</p>
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">Pequeños detalles. <span class="text-[#8da9c4]">Grandes viajes.</span></h1>
+        <p class="text-lg md:text-xl text-slate-200 max-w-2xl mx-auto mb-8">Accesorios, organizadores y recuerdos pensados para hacer tu próxima aventura más práctica y especial.</p>
+        <a href="#catalogo" class="inline-block bg-[#8da9c4] hover:bg-white text-[#0b2545] font-bold px-8 py-4 rounded-xl transition">Explorar productos</a>
+      </div>
+    </section>
+
+    <section class="container mx-auto px-4 max-w-6xl py-14">
+      <div class="grid md:grid-cols-3 gap-6 text-center">
+        <div class="bg-white rounded-2xl p-6 shadow-sm"><div class="text-2xl mb-2">✦</div><h2 class="font-bold text-[#0b2545]">Útiles para viajar</h2><p class="text-sm text-slate-500 mt-2">Ideas prácticas para organizar tus esenciales.</p></div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm"><div class="text-2xl mb-2">♡</div><h2 class="font-bold text-[#0b2545]">Diseño con intención</h2><p class="text-sm text-slate-500 mt-2">Detalles bonitos, funcionales y seleccionados con cuidado.</p></div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm"><div class="text-2xl mb-2">✧</div><h2 class="font-bold text-[#0b2545]">Para tus recuerdos</h2><p class="text-sm text-slate-500 mt-2">Productos que acompañan el viaje antes, durante y después.</p></div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="bg-white py-16">
+      <div class="container mx-auto px-4 max-w-6xl">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs uppercase tracking-[.2em] font-bold text-[#134074] mb-3">El catálogo</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-[#0b2545]">Tus próximos compañeros de viaje</h2>
+          <p class="text-slate-600 mt-3">Una primera selección de accesorios y productos Kamtali. Los precios están expresados en pesos mexicanos.</p>
+        </div>
+        <div class="kt-shop-filters" aria-label="Filtros del catálogo">
+          <label class="kt-shop-search"><span>Buscar por nombre</span><input id="shopSearch" type="search" placeholder="Ej. portapasaporte, journal..." aria-label="Buscar producto por nombre"></label>
+          <label><span>Tipo de producto</span><select id="shopProductType"><option value="">Todos los productos</option><option value="organizacion">Organización</option><option value="equipaje">Equipaje</option><option value="tecnologia">Tecnología</option><option value="recuerdos">Recuerdos</option><option value="personalizacion">Personalización</option><option value="coleccionables">Coleccionables</option><option value="kits">Kits de viaje</option></select></label>
+          <label><span>Tipo de viaje</span><select id="shopTripType"><option value="">Todos los viajes</option><option value="nacional">Nacional</option><option value="internacional">Internacional</option><option value="tematico">Temático</option><option value="crucero">Crucero</option><option value="universal">Cualquier viaje</option></select></label>
+          <button type="button" id="clearShopFilters" class="kt-shop-clear">Limpiar filtros</button>
+        </div>
+        <p id="shopResultsCount" class="kt-shop-count" aria-live="polite"></p>
+        <div id="shopProductGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <article class="product-card" data-product-id="portapasaporte" data-product-category="organizacion" data-trip-types="universal"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=900" alt="Portapasaporte de viaje" class="product-image"><div class="p-6"><p class="product-kicker">Organización</p><h3 class="product-title">Portapasaporte</h3><p class="product-desc">Mantén tu pasaporte protegido y a la mano durante tus traslados.</p><div class="product-bottom"><span class="product-price">$229 MXN</span><a class="product-link" href="https://wa.me/525615999821?text=Hola%20Kamtali,%20me%20interesa%20el%20portapasaporte" target="_blank" rel="noopener">Consultar / pedir</a></div></div></article>
+          <article class="product-card" data-product-id="etiqueta-maleta" data-product-category="equipaje" data-trip-types="universal"><img src="https://images.unsplash.com/photo-1581553680321-4fffae59fccd?q=80&w=900" alt="Etiqueta para equipaje" class="product-image"><div class="p-6"><p class="product-kicker">Equipaje</p><h3 class="product-title">Etiqueta para maleta</h3><p class="product-desc">Identifica tu equipaje fácilmente y dale un toque personal.</p><div class="product-bottom"><span class="product-price">$129 MXN</span><a class="product-link" href="https://wa.me/525615999821?text=Hola%20Kamtali,%20me%20interesa%20una%20etiqueta%20para%20maleta" target="_blank" rel="noopener">Consultar / pedir</a></div></div></article>
+          <article class="product-card" data-product-id="organizador-cables" data-product-category="tecnologia" data-trip-types="internacional universal"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=900" alt="Organizador de cables" class="product-image"><div class="p-6"><p class="product-kicker">Tecnología</p><h3 class="product-title">Organizador de cables</h3><p class="product-desc">Lleva juntos tus cables, adaptadores y pequeños accesorios electrónicos.</p><div class="product-bottom"><span class="product-price">$199 MXN</span><a class="product-link" href="https://wa.me/525615999821?text=Hola%20Kamtali,%20me%20interesa%20el%20organizador%20de%20cables" target="_blank" rel="noopener">Consultar / pedir</a></div></div></article>
+          <article class="product-card" data-product-id="travel-journal" data-product-category="recuerdos" data-trip-types="nacional internacional tematico crucero"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=900" alt="Travel journal" class="product-image"><div class="p-6"><p class="product-kicker">Recuerdos</p><h3 class="product-title">Travel Journal</h3><p class="product-desc">Un espacio para anotar lugares, momentos, recomendaciones y recuerdos.</p><div class="product-bottom"><span class="product-price">$179 MXN</span><a class="product-link" href="https://wa.me/525615999821?text=Hola%20Kamtali,%20me%20interesa%20el%20Travel%20Journal" target="_blank" rel="noopener">Consultar / pedir</a></div></div></article>
+          <article class="product-card" data-product-id="stickers-destinos" data-product-category="personalizacion" data-trip-types="nacional internacional tematico crucero"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=900" alt="Stickers de destinos" class="product-image"><div class="p-6"><p class="product-kicker">Personalización</p><h3 class="product-title">Stickers de destinos</h3><p class="product-desc">Colecciona ciudades y países para decorar tu diario, maleta o pasaporte de viaje.</p><div class="product-bottom"><span class="product-price">$69 MXN</span><a class="product-link" href="https://wa.me/525615999821?text=Hola%20Kamtali,%20me%20interesan%20los%20stickers%20de%20destinos" target="_blank" rel="noopener">Consultar / pedir</a></div></div></article>
+          <article class="product-card" data-product-id="bolsa-multiusos" data-product-category="organizacion" data-trip-types="universal"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?q=80&w=900" alt="Bolsa organizadora de viaje" class="product-image"><div class="p-6"><p class="product-kicker">Organización</p><h3 class="product-title">Bolsa multiusos</h3><p class="product-desc">Para guardar artículos personales y mantener tu equipaje en orden.</p><div class="product-bottom"><span class="product-price">$149 MXN</span><a class="product-link" href="https://wa.me/525615999821?text=Hola%20Kamtali,%20me%20interesa%20la%20bolsa%20multiusos" target="_blank" rel="noopener">Consultar / pedir</a></div></div></article>
+          <article class="product-card" data-product-id="photobook-personalizado" data-product-category="recuerdos" data-trip-types="nacional internacional tematico crucero"><img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=900" alt="Photobook personalizado" class="product-image"><div class="p-6"><p class="product-kicker">Hecho para ti</p><h3 class="product-title">Photobook personalizado</h3><p class="product-desc">Convierte las fotografías de tu aventura en un recuerdo impreso y diseñado especialmente.</p><div class="product-bottom"><span class="product-price">Desde $599 MXN</span><a class="product-link" href="https://wa.me/525615999821?text=Hola%20Kamtali,%20quiero%20cotizar%20un%20photobook%20personalizado" target="_blank" rel="noopener">Cotizar</a></div></div></article>
+          <article class="product-card" data-product-id="postales-coleccion" data-product-category="coleccionables" data-trip-types="nacional internacional tematico crucero"><img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?q=80&w=900" alt="Postales de colección" class="product-image"><div class="p-6"><p class="product-kicker">Coleccionables</p><h3 class="product-title">Colección de postales</h3><p class="product-desc">Una pequeña pieza de cada lugar para conservar o compartir tus viajes.</p><div class="product-bottom"><span class="product-price">$99 MXN</span><a class="product-link" href="https://wa.me/525615999821?text=Hola%20Kamtali,%20me%20interesan%20las%20postales%20de%20coleccion" target="_blank" rel="noopener">Consultar / pedir</a></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mx-auto px-4 max-w-6xl py-20">
+      <div class="rounded-3xl bg-[#0b2545] text-white overflow-hidden grid md:grid-cols-2">
+        <div class="p-8 md:p-12 flex flex-col justify-center">
+          <p class="text-xs uppercase tracking-[.2em] text-[#8da9c4] font-bold mb-3">Edición especial</p>
+          <h2 class="text-3xl md:text-4xl font-bold mb-5">Kit Europa</h2>
+          <p class="text-slate-200 leading-7 mb-6">Una combinación práctica para comenzar tu aventura europea con algunos esenciales: portapasaporte, etiqueta para equipaje y stickers de destinos, en un empaque listo para regalar.</p>
+          <p class="text-3xl font-bold text-[#8da9c4] mb-2">$499 MXN</p>
+          <p class="text-xs text-slate-300 mb-7">Precio sugerido de lanzamiento. Disponibilidad y personalización por confirmar.</p>
+          <a href="https://wa.me/525615999821?text=Hola%20Kamtali,%20quiero%20informacion%20del%20Kit%20Europa" target="_blank" rel="noopener" class="inline-block text-center bg-[#8da9c4] hover:bg-white text-[#0b2545] font-bold px-7 py-4 rounded-xl transition">Quiero mi Kit Europa</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?q=80&w=1200" alt="Accesorios y artículos preparados para un viaje" class="w-full h-72 md:h-full object-cover">
+      </div>
+    </section>
+
+    <section class="bg-white py-16">
+      <div class="container mx-auto px-4 max-w-4xl text-center">
+        <h2 class="text-3xl font-bold text-[#0b2545] mb-4">¿Buscas algo para tu próximo viaje?</h2>
+        <p class="text-slate-600 mb-7">Escríbenos y te ayudamos a encontrar el accesorio o recuerdo ideal.</p>
+        <a href="https://wa.me/525615999821?text=Hola%20Kamtali,%20quiero%20conocer%20el%20catalogo%20de%20Travel%20Shop" target="_blank" rel="noopener" class="inline-block bg-[#134074] hover:bg-[#0b2545] text-white font-bold px-8 py-4 rounded-xl">Hablar con Kamtali</a>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-[#0b2545] text-white py-10 border-t-4 border-[#134074] mt-16">
+    <div class="container mx-auto px-4 text-center">
+      <p class="font-semibold text-lg">Kamtali Travel &copy; 2026</p>
+      <p class="text-sm text-slate-300 mt-2">Donde tus sueños toman vuelo.</p>
+      <div class="flex flex-wrap justify-center gap-6 text-sm mt-5">
+        <a href="index.html" class="hover:text-[#8da9c4]">Inicio</a>
+        <a href="about.html" class="hover:text-[#8da9c4]">Nosotros</a>
+        <a href="shop.html" class="hover:text-[#8da9c4]">Travel Shop</a>
+      </div>
+      <p class="text-xs text-slate-400 mt-5">Todos los derechos reservados.</p>
+    </div>
+  <div class="text-center text-xs opacity-70 mt-4"><a href="admin.html">Acceso administrativo</a></div></footer>
+  <a href="https://wa.me/525615999821?text=Hola%20Kamtali%20Travel,%20estoy%20viendo%20la%20pagina%20y%20quiero%20asesoria" target="_blank" rel="noopener" class="whatsapp-float shadow-2xl" aria-label="Contacto por WhatsApp">
+    <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.413 9.863-9.847.001-2.633-1.02-5.107-2.875-6.964S14.638 1.461 12.007 1.46c-5.435 0-9.861 4.414-9.864 9.848-.001 1.73.457 3.414 1.326 4.933l-.43 1.571 1.61-.422zM17.51 14.86c-.304-.152-1.794-.885-2.047-.978-.254-.092-.44-.139-.625.139-.185.278-.71.885-.87 1.07-.16.185-.32.208-.624.056-.304-.152-1.284-.473-2.447-1.51-1.007-.896-1.517-2.003-1.714-2.338-.197-.334-.021-.515.15-.686.154-.153.304-.352.456-.528.152-.176.203-.296.304-.494.102-.198.051-.37-.025-.523-.076-.152-.625-1.506-.856-2.062-.225-.54-.452-.467-.624-.476l-.532-.01c-.185 0-.486.07-.741.349-.254.278-.972.951-.972 2.319s1.02 2.688 1.162 2.874c.143.185 2.007 3.066 4.863 4.298.68.293 1.21.468 1.623.6a3.9 3.9 0 0 0 1.782.112c.54-.08 1.794-.733 2.047-1.441.254-.707.178-1.314.178-1.441-.076-.127-.278-.203-.582-.355z"/></svg>
+  </a>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="demo-data.js"></script>
+<script src="site-commerce.js"></script>
+<script src="shop-cart.js"></script>
+<script src="shop-filters.js"></script>
+</body>
+</html>
